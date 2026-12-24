@@ -1,0 +1,22 @@
+global using static System.Math;
+using static System.Console;
+using System.Text;
+using Json = System.Text.Json;
+
+namespace App;
+
+public record Person(string Name);
+public record class Account(int Id);
+public readonly record struct Point(int X, int Y);
+
+class Reader
+{
+    void Read()
+    {
+        using var file = Open();
+        await using var stream = Open();
+        using StreamReader reader = new(file);
+        using System.IO.Stream? copy = Open();
+        using (var other = Open()) { }
+    }
+}
